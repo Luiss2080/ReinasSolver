@@ -19,7 +19,7 @@ ReinasSolver permite ver en el mismo problema la diferencia entre **búsqueda ex
 
 ## 🎬 Vista rápida
 
-No hay capturas: no se logró una captura fiable de la ventana. Flujo real de uso:
+Flujo real de uso (las imágenes están en [Capturas](#-capturas)):
 
 ```text
 Elegir N (control numérico, 1-100)
@@ -30,6 +30,24 @@ Elegir N (control numérico, 1-100)
         └───── N > 8 ──► Min-Conflicts ────┘
    [Reiniciar] limpia el tablero · F1 abre la ayuda · Ctrl+R / Ctrl+N / Ctrl+Q
 ```
+
+## 📱 Capturas
+
+Capturas reales de la aplicación en ejecución, tomadas en una pantalla virtual de Linux (Xvfb). El marco de la ventana y las fuentes pueden variar en Windows o macOS.
+
+<table>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/solucion-n8.png" width="400" alt="Tablero 8x8 resuelto con el aviso ¡Solución encontrada! y las estadísticas 8/8 reinas, 0 conflictos" /><br /><sub>N=8: aviso y celebración al encontrar la solución con Backtracking</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/tablero-n8.png" width="400" alt="Tablero de 8x8 con ocho reinas colocadas sin atacarse y estado Valida" /><br /><sub>N=8: solución completa, 8/8 reinas y 0 conflictos</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/solucion-n20.png" width="400" alt="Tablero de 20x20 resuelto con Min-Conflicts, 20 de 20 reinas" /><br /><sub>N=20: el panel indica que se usó Min-Conflicts</sub></td>
+    <td align="center" valign="top"><img src="docs/screenshots/sin-solucion-n3.png" width="400" alt="Tablero 3x3 vacío con un aviso rojo que explica que no existe solución para N=3" /><br /><sub>N=3: aviso de que matemáticamente no hay solución</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/screenshots/ayuda.png" width="400" alt="Ventana de ayuda con objetivo, controles, algoritmos y reglas" /><br /><sub>Ayuda (F1): controles, algoritmos y reglas</sub></td>
+  </tr>
+</table>
 
 ## ✨ Características
 
@@ -98,7 +116,7 @@ Resultado verificado: **64 pruebas, todas OK** (52 en `HeuristicaIATest` y 12 en
 
 ## 🚧 Lo que todavía no existe
 
-- Sin captura ni demostración grabada en este repositorio.
+- Sin demostración grabada en vídeo (sí hay [capturas](#-capturas) de la ventana).
 - Sin pruebas automatizadas de la interfaz gráfica.
 - Min-Conflicts no garantiza convergencia: si agota los 30 reinicios informa que no encontró solución.
 - No se pueden colocar reinas a mano ni elegir el algoritmo: el umbral N ≤ 8 está fijo en `HeuristicaIA.resolver()`.
